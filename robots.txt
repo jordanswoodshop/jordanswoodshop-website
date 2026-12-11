@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /photo-editor.html
+Sitemap: https://www.jordanswoodshop.com/sitemap.xml
